@@ -581,7 +581,7 @@ function App() {
                         <div key={category} className="space-y-1">
                           <div className="flex justify-between text-sm">
                             <span className="text-gray-600">{category}</span>
-                            <span className="font-bold text-gray-900">${amount.toFixed(2)}</span>
+                            <span className="font-bold text-gray-900">₹{amount.toFixed(2)}</span>
                           </div>
                           <div className="bg-gray-200 rounded-full h-2">
                             <div
