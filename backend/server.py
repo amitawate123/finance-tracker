@@ -378,7 +378,9 @@ def set_budget(budget: BudgetSet, user_id: str = Depends(verify_token)):
             "created_at": datetime.utcnow().isoformat()
         }
         budgets_collection.insert_one(budget_data)
-        return {"message": "Budget created successfully", "budget": budget_data}
+        # Return clean data without MongoDB _id
+        clean_budget_data = {k: v for k, v in budget_data.items() if k != "_id"}
+        return {"message": "Budget created successfully", "budget": clean_budget_data}
 
 @app.get("/api/expenses/export")
 def export_expenses(
