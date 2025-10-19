@@ -518,7 +518,7 @@ function App() {
                             </span>
                           </td>
                           <td className="px-6 py-4 text-sm text-gray-900">{expense.description}</td>
-                          <td className="px-6 py-4 text-sm font-bold text-gray-900 text-right">${expense.amount.toFixed(2)}</td>
+                          <td className="px-6 py-4 text-sm font-bold text-gray-900 text-right">₹{expense.amount.toFixed(2)}</td>
                           <td className="px-6 py-4 text-right">
                             <button
                               onClick={() => openEditModal(expense)}
