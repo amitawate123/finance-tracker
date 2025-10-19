@@ -611,16 +611,16 @@ function App() {
                 <div className="space-y-4">
                   <div className="flex justify-between items-center">
                     <span className="text-gray-600">Monthly Limit:</span>
-                    <span className="text-2xl font-bold text-gray-900">${budget.budget.monthly_limit.toFixed(2)}</span>
+                    <span className="text-2xl font-bold text-gray-900">₹{budget.budget.monthly_limit.toFixed(2)}</span>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-gray-600">Spent:</span>
-                    <span className="text-2xl font-bold text-gray-900">${budget.spent_amount?.toFixed(2)}</span>
+                    <span className="text-2xl font-bold text-gray-900">₹{budget.spent_amount?.toFixed(2)}</span>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-gray-600">Remaining:</span>
                     <span className={`text-2xl font-bold ${budget.remaining >= 0 ? 'text-green-600' : 'text-red-600'}`}>
-                      ${budget.remaining?.toFixed(2)}
+                      ₹{budget.remaining?.toFixed(2)}
                     </span>
                   </div>
                   <div className="mt-4">
