@@ -408,7 +408,7 @@ function App() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="bg-white border border-gray-200 rounded-2xl p-6">
                 <div className="text-sm text-gray-600 mb-2">Total Spent This Month</div>
-                <div className="text-3xl font-bold text-gray-900">${analytics?.total_amount?.toFixed(2) || '0.00'}</div>
+                <div className="text-3xl font-bold text-gray-900">₹{analytics?.total_amount?.toFixed(2) || '0.00'}</div>
                 <div className="text-sm text-gray-500 mt-1">{analytics?.expense_count || 0} transactions</div>
               </div>
 
@@ -416,8 +416,8 @@ function App() {
                 <div className="text-sm text-gray-600 mb-2">Budget Status</div>
                 {budget?.budget ? (
                   <>
-                    <div className="text-3xl font-bold text-gray-900">${budget.remaining?.toFixed(2)}</div>
-                    <div className="text-sm text-gray-500 mt-1">Remaining of ${budget.budget.monthly_limit}</div>
+                    <div className="text-3xl font-bold text-gray-900">₹{budget.remaining?.toFixed(2)}</div>
+                    <div className="text-sm text-gray-500 mt-1">Remaining of ₹{budget.budget.monthly_limit}</div>
                     <div className="mt-3 bg-gray-200 rounded-full h-2">
                       <div
                         className={`h-2 rounded-full ${budget.status === 'exceeded' ? 'bg-red-500' : 'bg-green-500'}`}
