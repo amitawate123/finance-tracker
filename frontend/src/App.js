@@ -438,7 +438,7 @@ function App() {
                       {Object.entries(analytics.category_breakdown).sort((a, b) => b[1] - a[1])[0][0]}
                     </div>
                     <div className="text-sm text-gray-500 mt-1">
-                      ${Object.entries(analytics.category_breakdown).sort((a, b) => b[1] - a[1])[0][1].toFixed(2)}
+                      ₹{Object.entries(analytics.category_breakdown).sort((a, b) => b[1] - a[1])[0][1].toFixed(2)}
                     </div>
                   </>
                 ) : (
