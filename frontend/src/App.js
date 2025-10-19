@@ -462,7 +462,7 @@ function App() {
                       </div>
                       <div className="flex items-center gap-4">
                         <span className="text-sm text-gray-500">{expense.date}</span>
-                        <span className="text-lg font-bold text-gray-900">${expense.amount.toFixed(2)}</span>
+                        <span className="text-lg font-bold text-gray-900">₹{expense.amount.toFixed(2)}</span>
                       </div>
                     </div>
                   ))}
