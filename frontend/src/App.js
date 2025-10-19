@@ -648,7 +648,7 @@ function App() {
               <h3 className="text-xl font-bold text-gray-900 mb-4">Set/Update Budget</h3>
               <form onSubmit={handleSetBudget} className="space-y-4">
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Monthly Limit ($)</label>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">Monthly Limit (₹)</label>
                   <input
                     type="number"
                     step="0.01"
