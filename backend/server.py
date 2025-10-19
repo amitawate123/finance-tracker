@@ -182,9 +182,12 @@ def create_expense(expense: ExpenseCreate, user_id: str = Depends(verify_token))
     
     expenses_collection.insert_one(expense_data)
     
+    # Return clean data without MongoDB _id
+    clean_expense_data = {k: v for k, v in expense_data.items() if k != "_id"}
+    
     return {
         "message": "Expense created successfully",
-        "expense": expense_data
+        "expense": clean_expense_data
     }
 
 @app.put("/api/expenses/{expense_id}")
