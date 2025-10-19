@@ -274,4 +274,8 @@ agent_communication:
   - agent: "main"
     message: "Initial implementation complete. All backend endpoints are implemented with JWT authentication, MongoDB storage using UUIDs (not ObjectIDs). Frontend has complete UI with authentication, dashboard, expense management, budget tracking, analytics, and CSV export. Please test all backend endpoints starting with authentication flow, then expense CRUD, budget management, analytics, and CSV export. Database: expense_tracker, Collections: users, expenses, budgets. All using UUID primary keys."
   - agent: "testing"
+    message: "Backend testing complete - all 19 tests passed. Fixed ObjectId serialization issues. All APIs working correctly."
+  - agent: "main"
+    message: "Currency changed from Dollar ($) to Rupees (₹) throughout the application as per user request. Ready for frontend testing. Please test complete user flow: signup/login → add expenses → view dashboard stats → check budget tracking → view analytics → export CSV → edit/delete expenses."
+  - agent: "testing"
     message: "✅ BACKEND TESTING COMPLETE: All 5 backend tasks are fully functional! Fixed critical ObjectId serialization issues in expense creation and budget creation endpoints. Comprehensive testing performed: 19/19 tests passed including authentication flow, CRUD operations, budget management, analytics, and CSV export. All calculations verified accurate. Minor validation issues noted but don't affect core functionality. Backend APIs ready for production use."
