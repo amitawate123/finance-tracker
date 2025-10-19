@@ -556,7 +556,7 @@ function App() {
                 <div className="space-y-3">
                   <div className="flex justify-between">
                     <span className="text-gray-600">Total Expenses:</span>
-                    <span className="font-bold text-gray-900">${analytics?.total_amount?.toFixed(2) || '0.00'}</span>
+                    <span className="font-bold text-gray-900">₹{analytics?.total_amount?.toFixed(2) || '0.00'}</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-gray-600">Transaction Count:</span>
@@ -565,7 +565,7 @@ function App() {
                   <div className="flex justify-between">
                     <span className="text-gray-600">Average per Transaction:</span>
                     <span className="font-bold text-gray-900">
-                      ${analytics?.expense_count ? (analytics.total_amount / analytics.expense_count).toFixed(2) : '0.00'}
+                      ₹{analytics?.expense_count ? (analytics.total_amount / analytics.expense_count).toFixed(2) : '0.00'}
                     </span>
                   </div>
                 </div>
